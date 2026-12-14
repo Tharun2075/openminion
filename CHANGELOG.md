@@ -7,6 +7,10 @@ This file tracks package-facing release notes for `openminion`.
 
 ## Unreleased
 
+- Documented `import_bundle()` as a planning helper that writes no memory and
+  named `MemoryService.import_bundle_snapshot` as the entrypoint that applies a
+  bundle snapshot. Import behavior is unchanged (Refs #1132).
+
 - Documented how `runtime.mcp_publish` selects tools: an omitted or empty
   `include_tools` behaves like `["*"]` and publishes every eligible runtime
   tool, `exclude_tools` wins over `include_tools`, and nothing is published
